@@ -1,0 +1,21 @@
+.sidebar {
+    text-align: center;
+    box-sizing: border-box;
+    border-right: 1px solid #000;
+    padding: 15px 20px;
+
+    .title {
+        margin-bottom: 5px;
+    }
+
+    .users_list {
+        list-style-type: none;
+
+        .item {
+            box-sizing: border-box;
+            color: grey;
+            font-size: 14px;
+            margin-bottom: 3px;
+        }
+    }
+}

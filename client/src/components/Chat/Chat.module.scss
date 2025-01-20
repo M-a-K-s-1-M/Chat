@@ -1,0 +1,12 @@
+.chat {
+    display: grid;
+    grid-template-columns: 15% 85%;
+    height: 100vh;
+    background-size: 100%;
+
+    .main {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+}
